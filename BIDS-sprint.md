@@ -4,7 +4,7 @@ pyaffineprep
 ```
 usage: pyaffineprep.py [-h] [--do-stc] [--no-mc] [--no-coreg] [--resample]
                        [--participant_label PARTICIPANT_LABEL [PARTICIPANT_LABEL ...]]
-                       [-t TASK_ID]
+                       [-t TASK_ID] [-r RUN_ID]
                        bids_dir output_dir {participant}
 
 pyaffineprep
@@ -26,4 +26,5 @@ Options for filtering BIDS queries:
                         one or more participant identifiers (the sub- prefix can be removed)
   -t TASK_ID, --task-id TASK_ID
                         select a specific task to be processed
-```
+  -r RUN_ID, --run-id RUN_ID
+                        select a specific run id to be processed
