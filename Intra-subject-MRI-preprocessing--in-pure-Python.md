@@ -1,3 +1,8 @@
+Abstract
+========
+Slice-timing correction, motion-correction, smoothing, and those kinds or things can be done natively using just the numpy / scipy stack.
+
+
 pyaffineprep
 ============
 
