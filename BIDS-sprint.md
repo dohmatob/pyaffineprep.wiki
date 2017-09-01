@@ -29,5 +29,8 @@ Options for filtering BIDS queries:
   -r RUN_ID, --run-id RUN_ID
                         select a specific run id to be processed
 ```
+
+Some unnecessarily fancy screenshots to impress absolutely nobody...
+================================
 ![](https://github.com/dohmatob/pyaffineprep/blob/master/screenshots/screen0.png)
 ![](https://github.com/dohmatob/pyaffineprep/blob/master/screenshots/screen1.png)
