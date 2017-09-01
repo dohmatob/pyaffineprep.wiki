@@ -28,3 +28,6 @@ Options for filtering BIDS queries:
                         select a specific task to be processed
   -r RUN_ID, --run-id RUN_ID
                         select a specific run id to be processed
+```
+
+![](https://drive.google.com/file/d/0B-njZxsmwjYNRUxNRWlPQU5heDQ/view?usp=sharing)
